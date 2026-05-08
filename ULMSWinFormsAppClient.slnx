@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ULMSWinFormsApp.Test/ULMSWinFormsApp.Test.csproj" Id="a546f915-df9c-4992-9da2-578764bfc7e1" />
+  <Project Path="ULMSWinFormsApp/ULMSWinFormsApp.csproj" />
+</Solution>
